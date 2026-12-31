@@ -143,3 +143,4 @@ Reproducers for Whisper issues from a rule-by-rule audit against the ISA manual 
 | [whisper#410](https://github.com/tenstorrent/whisper/issues/410) | [whisper-iprio-array-no-imsic](whisper-iprio-array-no-imsic/) |
 | [whisper#432](https://github.com/tenstorrent/whisper/issues/432) | [whisper-mtip-stale-mtime-below-mtimecmp](whisper-mtip-stale-mtime-below-mtimecmp/) |
 | [whisper#434](https://github.com/tenstorrent/whisper/issues/434) | [whisper-ptw-access-fault-tinst](whisper-ptw-access-fault-tinst/) |
+| [whisper#452](https://github.com/tenstorrent/whisper/issues/452) | [whisper-sie-delegated-machine-interrupts](whisper-sie-delegated-machine-interrupts/) |
