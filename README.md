@@ -144,3 +144,5 @@ Reproducers for Whisper issues from a rule-by-rule audit against the ISA manual 
 | [whisper#432](https://github.com/tenstorrent/whisper/issues/432) | [whisper-mtip-stale-mtime-below-mtimecmp](whisper-mtip-stale-mtime-below-mtimecmp/) |
 | [whisper#434](https://github.com/tenstorrent/whisper/issues/434) | [whisper-ptw-access-fault-tinst](whisper-ptw-access-fault-tinst/) |
 | [whisper#452](https://github.com/tenstorrent/whisper/issues/452) | [whisper-sie-delegated-machine-interrupts](whisper-sie-delegated-machine-interrupts/) |
+| [whisper#454](https://github.com/tenstorrent/whisper/issues/454) | [whisper-bf16-fma-double-rounding](whisper-bf16-fma-double-rounding/) |
+| [whisper#455](https://github.com/tenstorrent/whisper/issues/455) | [whisper-pmp-stale-decode](whisper-pmp-stale-decode/) |
